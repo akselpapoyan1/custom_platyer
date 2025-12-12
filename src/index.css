@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 220 20% 10%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 20% 14%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 20% 14%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 220 20% 10%;
+
+    --secondary: 217 32% 20%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217 32% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 217 32% 25%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 32% 20%;
+    --input: 217 32% 20%;
+    --ring: 212 26% 83%;
+
+    --radius: 0.5rem;
+
+    /* Video Player Tokens */
+    --player-background: 0 0% 0%;
+    --player-foreground: 0 0% 100%;
+    --player-overlay: 0 0% 0%;
+    --player-hover: 0 0% 100% / 0.1;
+    --player-tooltip: 0 0% 20%;
+    --player-tooltip-foreground: 0 0% 100%;
+    --player-menu: 220 20% 18%;
+    --player-accent: 199 89% 48%;
+
+    /* Chapter Colors */
+    --chapter-1: 199 89% 48%;
+    --chapter-2: 280 85% 65%;
+    --chapter-3: 142 76% 45%;
+    --chapter-4: 38 92% 50%;
+    --chapter-5: 340 82% 60%;
+    --chapter-6: 262 83% 58%;
+    --chapter-7: 172 66% 50%;
+
+    --sidebar-background: 220 20% 8%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 20% 15%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 220 20% 15%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
